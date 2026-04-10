@@ -1,4 +1,4 @@
-# Synthetic Test Data and Test Case Generator
+# Synthetic Test Data and Test Case Generator for testing RAG
 
 # Manual way
 
