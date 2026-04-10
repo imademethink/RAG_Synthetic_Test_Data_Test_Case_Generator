@@ -8,7 +8,7 @@
 
 <img width="1536" height="1024" alt="Thumbnail" src="https://github.com/user-attachments/assets/d2730899-1929-4ae5-ba5f-47905a4127e2" />
 
-# YouTube video with detailed explaination and demo https://youtu.be/T-2UHIW7VIc
+# YouTube video with detailed explaination and demo https://youtu.be/5quhwvkYs30
 
 
 # How it works?
