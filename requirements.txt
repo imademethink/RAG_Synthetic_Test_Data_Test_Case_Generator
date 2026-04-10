@@ -1,0 +1,6 @@
+langchain-community==0.2.10
+unstructured
+langchain_ollama==0.1.3
+libmagic
+ragas==0.2.2
+rouge_score
